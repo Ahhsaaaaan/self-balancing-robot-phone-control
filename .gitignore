@@ -1,0 +1,17 @@
+# macOS & OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Local notes & non-code docs
+GEMINI.md
+HANDOFF.md
+ARCHITECTURE.md
+PHONE_CONTROL.md
+
+# Arduino build artifacts
+build/
+*.elf
+*.bin
+*.map
